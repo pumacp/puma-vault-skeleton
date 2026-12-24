@@ -1,6 +1,8 @@
 ---
 title: "{{title}}"
 type: moc
+jd: ""
+para: Meta
 tags: [moc]
 aliases: []
 ---

@@ -1,6 +1,6 @@
 ---
 title: "MOC Templates"
-jd: "00.10"
+jd: "00.05"
 para: Meta
 type: moc
 tags: [moc, templates]
@@ -9,6 +9,8 @@ tags: [moc, templates]
 # 🧩 MOC — Templates
 
 Note-type templates. Copy one when creating a new note of that type. Placeholder links inside templates are shown as `code` so they never count as broken links until you fill them in.
+
+Obsidian's core **Templates** plugin fills `{{title}}`, `{{date}}`, and `{{time}}`. Replace every other `{{placeholder}}` by hand. See [[Recommended-Plugins]].
 
 ## Note types
 - [[Template-Fleeting-Note]] — quick capture (Inbox)

@@ -1,36 +1,24 @@
 ---
-title: "{{ title }}"
-author: Shuvangkar Das
-date: ", {{time:HH:mm}}"
+title: "{{title}}"
+type: idea
+jd: ""
+para: Inbox
 tags: [idea, template]
-aliases: []
+created: "{{date}}"
 ---
 
-# 💡 {{ title }}
+# 💡 {{title}}
 
-> [!abstract] Idea Capture
-> Describe the core idea clearly and concisely. What problem does it solve? What opportunity does it represent?
+**In one sentence:**
 
----
+## The problem or opportunity
+What prompted this idea?
 
-## The Idea
+## Why it could matter
+Who benefits, and how would you know it worked?
 
-- 
+## Smallest next step
+- [ ] One concrete action that would test the idea
 
----
-
-## Why It Matters
-
-*What is the potential value or impact of this idea?*
-
----
-
-## Next Steps
-
-- [ ] Research feasibility
-- [ ] Link to related notes
-
----
-
-## Related Notes
-
+## See also
+[[GTD]] · [[SOMEDAY-WAITING-PROJECTS]]

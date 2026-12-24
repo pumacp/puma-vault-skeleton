@@ -21,13 +21,13 @@ This skeleton is **plain Markdown** — a folder of `.md` files. It works in Obs
 Open the folder directly. `[[Wikilinks]]` work in Logseq and Foam; in VS Code use any Markdown/wikilink extension. The structure and content are identical.
 
 ## Option C — Tool-free
-Just read the Markdown. The Johnny Decimal numbers ([[JD-Master-Index]]) tell you where everything is, and every note ends with a **See also** section so you can follow links by hand.
+Just read the Markdown. The Johnny Decimal numbers ([[JD-Master-Index]]) tell you where everything is, and most notes end with a **See also** section so you can follow links by hand.
 
 ## First 10 minutes
 1. Read [[index]] and [[00 - Home]].
 2. Skim [[README-Methodologies]] and [[MOC-Methodologies]] to learn the seven core methods.
 3. Look at a worked example pair, e.g. [[EX-Project-Charter]] ↔ [[EX-Project-NextActions]].
-4. Copy `40 - Projects/_EXAMPLE-Project` to start your own project.
+4. Copy `40 - Projects/_EXAMPLE-Project` to start your own project. Rename the folder **and** its notes: two notes with the same name make `[[wikilinks]]` ambiguous. Then update the links between them and add them to [[MOC Projects]].
 
 ## Make it yours
 - Capture into `10 - Inbox`, then file by actionability with [[PARA]].

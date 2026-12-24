@@ -35,9 +35,11 @@ Distill   ← Zettelkasten + MOC      (30 - Permanent, 80 - MOC)
 Express   ← LLM Wiki + permanent notes + publishing
 ```
 
-## Modular (opt-in, 6 new + the research/dev/prompting modules)
+## Modular (opt-in, 6)
 
-[[Evergreen Notes]] · [[Progressive Summarization]] · [[Feynman Technique]] · [[SQ3R]] · [[Spaced Repetition]] · [[Diataxis]] — plus the research-flow (Keshav, MIT WP316, PRISMA/SLR, DSR), development (SDD, OpenSpec, BMAD, CDD) and prompting (RCOIF, CoT, Contextual Anchoring) notes documented elsewhere in the vault.
+[[Evergreen Notes]] · [[Progressive Summarization]] · [[Feynman Technique]] · [[SQ3R]] · [[Spaced Repetition]] · [[Diataxis]]
+
+The vault also includes a paper-reading worksheet ([[Template-Keshav-ThreePass]]) and two prompting examples ([[EX-Prompt-RCOIF]], [[EX-Prompt-Chain-of-Thought]]).
 
 ## Reference only (not implemented)
 

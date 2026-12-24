@@ -1,86 +1,74 @@
 ---
 id: CSS-Snippets-Guide
-title: "🎨 CSS Snippets & Obsidian Styling Guide"
+title: "CSS Snippets & Obsidian Styling Guide"
 type: meta
-tags: [meta, css, snippets, obsidian, styling, bdd, critical-thinking, fleeting-note, gtd, hypothesis, literature-note, metrics, moc, permanent-note, precision-recall, red-teaming, research-methodology, vault]
+jd: "00.06"
+para: Meta
+tags: [meta, css, snippets, obsidian, styling]
 created: 2026-03-01
 ---
 
 # 🎨 CSS Snippets & Obsidian Styling Guide
 
-> [!info] Overview
-> Custom visual styles for this vault.
-> Main stylesheet: 00 - Meta/Snippets/puma-styles.css
+> [!info] Optional
+> The skeleton ships **no stylesheet** and looks fine without one. This note shows how to add your own.
 
-## Activating the Stylesheet
+## Add a snippet
+1. In Obsidian, open *Settings → Appearance → CSS snippets* and select the folder icon. Obsidian opens `.obsidian/snippets`.
+2. Create a file there, for example `my-callouts.css`, and paste the CSS below.
+3. Return to *CSS snippets*, reload the list, and turn the snippet on.
 
-> [!tip] How to enable
-> ```
-> Obsidian → Settings → Appearance → CSS Snippets
-> → Click the folder icon → confirm puma-styles.css is present
-> → Toggle ON: puma-styles
-> → Restart Obsidian if styles don't appear immediately
-> ```
-
----
-
-## Custom Callout Types
-
-```markdown
-> [!fleeting] Fleeting Note
-> Raw capture — process within 48 hours.
-
-> [!literature] Literature Note  
-> Insight from external source.
-
-> [!permanent] Permanent Note
-> Stable, atomic idea.
-
-> [!experiment] Experiment Note
-> Observed: F1-macro = 0.68 on condition C2.
-
-> [!spec] Specification
-> Given/When/Then BDD scenario.
-
-> [!red-team] Red Team Challenge
-> Rival hypothesis or adversarial critique.
-
-> [!progress] Progress Bar
-> Writing Chapter 2: ████░░░░ 40%
+## Example: custom callouts
+```css
+.callout[data-callout="fleeting"] {
+  --callout-color: 234, 179, 8;
+  --callout-icon: lucide-zap;
+}
+.callout[data-callout="literature"] {
+  --callout-color: 59, 130, 246;
+  --callout-icon: lucide-book-open;
+}
+.callout[data-callout="permanent"] {
+  --callout-color: 34, 197, 94;
+  --callout-icon: lucide-gem;
+}
 ```
 
----
-
-## Maturity Tags
+Use them in any note:
 
 ```markdown
-#seedling  → New idea, needs more evidence
-#growing   → Multiple sources confirming idea
-#evergreen → Stable, well-supported, reused across contexts
+> [!fleeting] Fleeting note
+> Raw capture, to process within 48 hours.
+
+> [!literature] Literature note
+> An insight from an external source.
+
+> [!permanent] Permanent note
+> A stable, atomic idea.
 ```
 
----
+Without the snippet, Obsidian shows these callouts in its default style.
 
-## Graph View Customisation
+## Maturity tags
+```markdown
+#seedling  → new idea, needs more evidence
+#growing   → several sources support it
+#evergreen → stable and reused across contexts
+```
 
-In Obsidian Graph View settings:
-- **Colour groups:**
-  - `path:30 - Permanent` → Green (#22c55e)
-  - `path:20 - Literature` → Blue (#3b82f6)
-  - `path:40 - Projects` → Orange (#f97316)
-  - `path:80 - MOC` → Purple (#a855f7)
-  - `path:60 - Resources` → Yellow (#eab308)
-  - `path:90 - GTD` → Red (#ef4444)
-- **Filters:**
-  - Exclude: `path:70 - Archive` `path:00 - Meta`
+## Graph view colours
+In the graph view settings, add a group for each area:
 
----
+| Query | Suggested colour |
+|-------|------------------|
+| `path:"20 - Literature"` | Blue |
+| `path:"30 - Permanent"` | Green |
+| `path:"40 - Projects"` | Orange |
+| `path:"60 - Resources"` | Yellow |
+| `path:"80 - MOC"` | Purple |
+| `path:"90 - GTD"` | Red |
 
-## Recommended Themes
+To hide the system and archive areas, filter with `-path:"00 - Meta" -path:"70 - Archive"`.
 
-For best readability with this vault's CSS:
-- **Minimal** (by kepano) — Clean, works well with Dataview tables
-- **Things** — Nice typography for long reading
-- **AnuPpuccin** — Good colour differentiation for graph view
-
-Install via: Settings → Appearance → Themes → Browse
+## See also
+[[MOC Snippets]] · [[Recommended-Plugins]] · [[MOC Meta]]

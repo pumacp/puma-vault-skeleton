@@ -14,7 +14,7 @@ A **generic, reusable, self-documenting knowledge-organization skeleton** for Ob
 
 ## Where to go
 - 🚀 **[[Getting-Started]]** — open the folder as a vault (or use it tool-free) in minutes.
-- 🌐 **[[Quartz-Publishing]]** — publish the vault as a website with Quartz 4.
+- 🌐 **[[Quartz-Publishing]]** — publish the vault as a website with Quartz.
 - 🧭 **[[MOC-Methodologies]]** — the seven core methods plus opt-in modules.
 - 🏠 **[[00 - Home]]** — the in-vault dashboard.
 - 🔢 **[[JD-Master-Index]]** — find anything by its numeric address.

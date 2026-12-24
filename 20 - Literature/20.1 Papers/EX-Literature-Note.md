@@ -6,7 +6,7 @@ jd: "20.11"
 para: Literature
 tags: [example, literature, note]
 read_status: read
-created: "{{date}}"
+created: 2026-06-08
 ---
 
 # Example Literature Note

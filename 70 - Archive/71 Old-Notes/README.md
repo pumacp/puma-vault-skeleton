@@ -1,4 +1,7 @@
 ---
+title: "Old Notes Archive"
+jd: "71.00"
+para: Archive
 type: readme
 tags: [readme, archive]
 ---

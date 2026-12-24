@@ -1,3 +1,17 @@
+---
+title: "MOC Plugins Config"
+jd: "00.07"
+para: Meta
+type: moc
+tags: [moc, plugins]
+---
 
-[[00 - Meta/Plugins-Config/Git-GitHub-Setup]]
-[[00 - Meta/Plugins-Config/Recommended-Plugins]]
+# 🔌 MOC — Plugins & Setup
+
+Optional tools that pair well with the vault. None is required.
+
+- [[Recommended-Plugins]] — optional Obsidian plugins and core settings
+- [[Git-GitHub-Setup]] — version control and backup
+
+## See also
+[[MOC Meta]] · [[Getting-Started]]

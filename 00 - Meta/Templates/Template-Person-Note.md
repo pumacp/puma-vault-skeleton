@@ -2,6 +2,8 @@
 id: "PER-{{full-name}}"
 title: "{{full-name}}"
 type: person-note
+jd: ""
+para: Permanent
 role: ""
 affiliation: ""
 field: ""

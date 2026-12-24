@@ -1,23 +1,19 @@
 ---
-title: "{{ title }}"
-author: Your Name
-date: ", {{time:HH:mm}}"
-tags: [private, knowledge-management, second-brain, template]
-aliases: []
+title: "{{title}}"
+type: private-note
+jd: ""
+para: Resource
+publish: false
+tags: [private, template]
+created: "{{date}}"
 ---
 
-# 🔒 {{ title }}
+# 🔒 {{title}}
 
-> [!warning] Private Note
-> This note is marked private. Review before sharing or publishing.
+> [!warning] Private
+> The `private` tag and `publish: false` are reminders, not protection. Keep this note out of public repositories and published sites.
 
----
+## Notes
 
-*Add your private content here.*
-
----
-
->🧠 _A note from the Second Brain of_ [Your Name](https://shuvangkardas.com)
-
-## References
-
+## See also
+[[Git-GitHub-Setup]] · [[Quartz-Publishing]]

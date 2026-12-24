@@ -1,29 +1,23 @@
 ---
-Title: "{{ title }}"
-Author: Shuvangkar Das
-Date: ""
-Type: Task-Note
-Alias: 
+title: "{{title}}"
+type: task-note
+jd: ""
+para: Project
+status: open
+due: ""
+tags: [task, template]
+created: "{{date}}"
 ---
 
-# ✅ {{ title }}
+# ✅ {{title}}
 
-> [!todo] Task
-> Define the task clearly — what needs to be done, by whom, and by when.
+**Outcome:** what is true when this task is finished?
 
----
+## Steps
+- [ ] Next physical action (verb + object)
 
-## Tasks
+## Context
+Links, constraints, or people involved.
 
-### ""
-- [ ] 
-
----
-
-## Context & Notes
-
-*Add any relevant context, blockers, or references here.*
-
----
-
-## References
+## See also
+[[TASKS-Active]] · [[GTD]]

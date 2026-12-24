@@ -1,4 +1,7 @@
 ---
+title: "Completed Items Archive"
+jd: "72.00"
+para: Archive
 type: readme
 tags: [readme, archive]
 ---

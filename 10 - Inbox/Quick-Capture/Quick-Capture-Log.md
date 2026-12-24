@@ -5,7 +5,7 @@ type: capture-log
 jd: "10.02"
 para: Inbox
 tags: [inbox, capture, quick, gtd]
-created: "{{date}}"
+created: 2026-06-08
 ---
 
 # ⚡ Quick Capture Log

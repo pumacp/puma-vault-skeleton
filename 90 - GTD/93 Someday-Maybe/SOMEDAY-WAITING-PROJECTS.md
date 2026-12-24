@@ -5,8 +5,8 @@ type: gtd-someday
 jd: "93.01"
 para: Meta
 tags: [gtd, someday, ideas, example]
-created: "{{date}}"
-updated: "{{date}}"
+created: 2026-06-08
+updated: 2026-06-08
 ---
 
 # 🌱 Someday / Maybe
