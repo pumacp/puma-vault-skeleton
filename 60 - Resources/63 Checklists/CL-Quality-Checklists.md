@@ -5,7 +5,7 @@ type: checklist
 jd: "63.01"
 para: Resource
 tags: [checklist, quality, reproducibility, ai-validation, verification]
-created: "{{date}}"
+created: 2026-06-08
 ---
 
 # ✅ Quality Checklists

@@ -5,8 +5,8 @@ type: gtd-tasks
 jd: "91.01"
 para: Meta
 tags: [gtd, tasks, active, example]
-created: "{{date}}"
-updated: "{{date}}"
+created: 2026-06-08
+updated: 2026-06-08
 ---
 
 # ✅ Active Tasks

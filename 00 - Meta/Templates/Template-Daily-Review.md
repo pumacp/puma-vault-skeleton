@@ -2,7 +2,9 @@
 id: "GT-Daily-{{date}}"
 title: "Daily Review — {{date}}"
 type: gtd-daily
-tags: [gtd, daily-review, tasks, academic-writing, ai-tools, anthropic, claude, dataset, hypothesis, metrics, perplexity, precision-recall, research, research-methodology, research-tools, template, zotero]
+jd: ""
+para: Meta
+tags: [gtd, daily-review, tasks, template]
 date: "{{date}}"
 created: "{{date}}"
 ---
@@ -35,45 +37,39 @@ created: "{{date}}"
 
 ## 📊 Project status
 
-| Stage | Status | Blocker |
-|-------|--------|---------|
-| F0 Initiation | ✅ Complete | — |
-| F1 Design | 🔄 In progress | "{{blocker if any}}" |
-| F2 Prototype | ⏳ Pending | "{{waiting for}}" |
-| F3 Extension | ⏳ Pending | — |
-| F4 Analysis | ⏳ Pending | — |
-| F5 Closure | ⏳ Pending | — |
+| Project | Status | Blocker |
+|---------|--------|---------|
+| "{{Project 1}}" | 🔄 In progress | "{{blocker if any}}" |
+| "{{Project 2}}" | ⏳ Pending | "{{waiting for}}" |
 
 ---
 
 ## 📚 Reading & Processing
 
-- [ ] Papers to read today: "{{paper1}}, {{paper2}}"
+- [ ] To read today: "{{source 1}}, {{source 2}}"
 - [ ] Notes to process from Inbox: "{{N}}" fleeting notes
-- [ ] Zotero items to tag: "{{N}}"
 
 ---
 
-## 💻 Code Tasks
+## 🛠️ Focused Work
 
-- [ ] "{{Code task 1}}"
-- [ ] "{{Code task 2}}"
+- [ ] "{{Work task 1}}"
+- [ ] "{{Work task 2}}"
 
 ---
 
-## 💬 AI Interactions Logged Today
+## 💬 AI Interactions Logged Today (optional)
 
 | Tool | Purpose | Quality | Notes |
 |------|---------|---------|-------|
-| "{{Claude}}" | "{{Refined hypothesis}}" | "{{High}}" | "{{Summary}}" |
-| "{{Perplexity}}" | "{{Found paper X}}" | "{{Medium}}" | "{{Needed verification}}" |
+| "{{Tool}}" | "{{What you asked for}}" | "{{High / Medium / Low}}" | "{{What you verified}}" |
 
 ---
 
 ## 🔄 Waiting For
 
-- [ ] "{{Waiting for: tutor feedback on Ch1}}" — sent "{{date}}"
-- [ ] "{{Waiting for: dataset download}}" — submitted "{{date}}"
+- [ ] "{{Waiting for: feedback on a draft}}" — sent "{{date}}"
+- [ ] "{{Waiting for: reply from a contact}}" — submitted "{{date}}"
 
 ---
 
@@ -86,7 +82,7 @@ created: "{{date}}"
 ## 🌙 End-of-Day Review
 
 - **Completed MITs:** "{{0/3}}"
-- **Papers processed:** "{{N}}"
+- **Sources processed:** "{{N}}"
 - **Inbox items:** "{{N remaining}}"
 - **Energy level:** "{{1-5}}"
 - **One thing learned today:** "{{insight}}"

@@ -1,4 +1,7 @@
 ---
+title: "Deprecated Items"
+jd: "73.00"
+para: Archive
 type: readme
 tags: [readme, archive]
 ---

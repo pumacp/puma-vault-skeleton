@@ -2,6 +2,8 @@
 id: WAITING-Log
 title: "⏳ Waiting For Log"
 type: gtd-waiting
+jd: "94.01"
+para: Meta
 tags: [gtd, waiting, blocked, example]
 created: 2026-03-01
 ---

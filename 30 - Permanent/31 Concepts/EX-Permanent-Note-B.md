@@ -6,7 +6,7 @@ jd: "31.12"
 para: Permanent
 tags: [example, permanent, concept]
 maturity: seedling
-created: "{{date}}"
+created: 2026-06-08
 ---
 
 # Example Permanent Note B

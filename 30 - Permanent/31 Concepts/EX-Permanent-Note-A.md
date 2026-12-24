@@ -6,7 +6,7 @@ jd: "31.11"
 para: Permanent
 tags: [example, permanent, concept]
 maturity: growing
-created: "{{date}}"
+created: 2026-06-08
 ---
 
 # Example Permanent Note A

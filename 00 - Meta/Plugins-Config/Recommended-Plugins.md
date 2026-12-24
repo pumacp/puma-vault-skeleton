@@ -5,7 +5,7 @@ type: meta
 jd: "00.03"
 para: Meta
 tags: [meta, plugins, obsidian, setup]
-created: "{{date}}"
+created: 2026-06-08
 ---
 
 # 🔌 Recommended Obsidian Plugins (all optional)
@@ -17,7 +17,7 @@ created: "{{date}}"
 | Plugin | Why |
 |--------|-----|
 | **Dataview** | Query the vault like a database (dynamic tables of tasks, notes). |
-| **Templater** | Fill the note-type [[MOC Templates|templates]] automatically; set the template folder to `00 - Meta/Templates`. |
+| **Templater** | Script your own templates. It uses `<% %>` commands, so the bundled [[MOC Templates\|templates]] need converting first. |
 | **Tasks** | Track checkboxes across the vault with due dates and filters (powers [[TASKS-Active]]). |
 | **Calendar + Periodic Notes** | Daily/weekly notes from a calendar; point them at `90 - GTD/95 Reviews`. |
 | **Obsidian Git** | Version and back up the vault to GitHub (see [[Git-GitHub-Setup]]). |
@@ -30,6 +30,8 @@ created: "{{date}}"
 - **Advanced Tables**, **Tag Wrangler**, **Auto Link Title**, **Front Matter Title** — quality-of-life.
 
 ## Suggested core settings
+Turn on the core **Templates** plugin and set its folder to `00 - Meta/Templates`. It fills `{{title}}`, `{{date}}`, and `{{time}}` in the bundled templates; replace the other placeholders by hand.
+
 ```
 Default new note location: 10 - Inbox
 Use [[Wikilinks]]: ON · Always update internal links: ON

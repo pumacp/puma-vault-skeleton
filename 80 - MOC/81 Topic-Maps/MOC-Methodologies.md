@@ -23,7 +23,7 @@ The seven fuse into the **Capture → Organize → Distill → Express** loop.
 | LLM Wiki | Express | [[LLM Wiki]] |
 | CeReBro / CODE | Orchestration (all four) | [[CeReBro (CODE)]] |
 
-## 🟩 Modular — opt-in by profile (6 + research/dev/prompting layers)
+## 🟩 Modular — opt-in by profile (6)
 | Module | Bridges | Note |
 |--------|---------|------|
 | Evergreen Notes | Zettelkasten / LLM Wiki | [[Evergreen Notes]] |
@@ -33,7 +33,7 @@ The seven fuse into the **Capture → Organize → Distill → Express** loop.
 | Spaced Repetition | Review of permanent notes | [[Spaced Repetition]] |
 | Diataxis | Express / publishing | [[Diataxis]] |
 
-> Research-flow (Keshav, MIT WP316, PRISMA/SLR, DSR), development (SDD, OpenSpec, BMAD, CDD) and prompting (RCOIF, CoT, Contextual Anchoring) modules are documented in `30 - Permanent` and `60 - Resources`.
+> Also included: a paper-reading worksheet ([[Template-Keshav-ThreePass]]) and two prompting examples ([[EX-Prompt-RCOIF]], [[EX-Prompt-Chain-of-Thought]]).
 
 ## 🟥 Reference only — described, not implemented (2)
 | Method | Why not integrated | Note |

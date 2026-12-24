@@ -2,6 +2,8 @@
 id: "SRC-{{author}}-{{year}}"
 title: "{{author}} ({{year}}) — {{short-title}}"
 type: source-note
+jd: ""
+para: Literature
 author: "{{author}}"
 year: "{{year}}"
 citekey: ""

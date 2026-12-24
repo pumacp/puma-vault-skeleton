@@ -5,8 +5,8 @@ type: gtd-projects
 jd: "92.01"
 para: Meta
 tags: [gtd, projects, master, example]
-created: "{{date}}"
-updated: "{{date}}"
+created: 2026-06-08
+updated: 2026-06-08
 ---
 
 # 📋 Projects Master List

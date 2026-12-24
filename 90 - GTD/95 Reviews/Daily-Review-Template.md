@@ -2,7 +2,9 @@
 id: Daily-Review-Template
 title: "📅 Daily Review Template"
 type: gtd-daily-template
-tags: [gtd, daily-review, template, academic-writing, research]
+jd: "95.01"
+para: Meta
+tags: [gtd, daily-review, template]
 created: 2026-03-01
 ---
 
@@ -29,17 +31,17 @@ created: 2026-03-01
 
 ## 📚 Reading Today
 
-- [ ] {{Paper or section}}
+- [ ] {{Source or section}}
 
 ---
 
-## 💻 Code / Writing Today
+## 🛠️ Focused Work Today
 
 - [ ] {{Task}}
 
 ---
 
-## 🤖 AI Interactions to Log
+## 🤖 AI Interactions to Log (optional)
 
 | Tool | Purpose | Logged? |
 |------|---------|---------|

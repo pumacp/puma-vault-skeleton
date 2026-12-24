@@ -37,7 +37,7 @@
   <sub><strong>PUMA Contact</strong></sub><br>
   <a href="https://www.reddit.com/r/pumaproject/">Reddit</a> ·
   <a href="https://discord.gg/fVhcpHREJv">Discord</a> ·
-  <a href="https://x.com/puma__project">Twitter/X</a> ·
+  <a href="https://x.com/puma__project">Twitter/X</a>
 </p>
 <br>
 
@@ -60,7 +60,7 @@ A complete folder skeleton on a **Johnny Decimal** spine, pre-wired with seven f
 | Express | [LLM Wiki](60%20-%20Resources/67%20Methodologies/67.1%20Core/LLM%20Wiki.md) | publish / AI context |
 | Orchestration | [CeReBro (CODE)](60%20-%20Resources/67%20Methodologies/67.1%20Core/CeReBro%20(CODE).md) | binds all of the above |
 
-Opt-in modules (research, development, prompting, learning) and clearly-fenced *reference-only* methods are documented under `60 - Resources/67 Methodologies/`.
+Six opt-in modules and clearly-fenced *reference-only* methods are documented under `60 - Resources/67 Methodologies/`.
 
 ## Structure (Johnny Decimal root)
 ```
@@ -72,12 +72,12 @@ Opt-in modules (research, development, prompting, learning) and clearly-fenced *
 1. **Clone or download** this repository.
 2. **Obsidian:** *Open folder as vault* → select the folder. (Obsidian writes its own config on first open; none ships here.)
 3. Open `index.md` or `00 - Home.md` and follow `MOC Navigation`.
-4. Copy `40 - Projects/_EXAMPLE-Project` to start your first project.
+4. Copy `40 - Projects/_EXAMPLE-Project` to start your first project, then rename the folder and its notes so their names stay unique.
 
 It also works in **Logseq, Foam, VS Code, or by simply reading the files**. Full guide: [`Getting-Started.md`](Getting-Started.md).
 
 ## Publish a website (optional)
-Turn the vault into a site with **Quartz 4** (jackyzha0). No Quartz config ships here — see [`Quartz-Publishing.md`](Quartz-Publishing.md).
+Turn the vault into a site with **Quartz** (jackyzha0). No Quartz config ships here — see [`Quartz-Publishing.md`](Quartz-Publishing.md).
 
 ## Quality
 The skeleton targets: 0 broken links · ≥7 core methods each with ≥2 worked examples · 100% of explanatory notes classified. How to verify it yourself (no code shipped): [`Verification.md`](Verification.md).

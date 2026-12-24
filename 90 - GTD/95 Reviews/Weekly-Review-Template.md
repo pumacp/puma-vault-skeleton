@@ -2,7 +2,9 @@
 id: Weekly-Review-Template
 title: "📆 Weekly Review Template"
 type: gtd-weekly-template
-tags: [gtd, weekly-review, template, github, research-tools, zotero]
+jd: "95.02"
+para: Meta
+tags: [gtd, weekly-review, template]
 created: 2026-03-01
 ---
 
@@ -21,8 +23,7 @@ created: 2026-03-01
 - [ ] Process `10 - Inbox/Fleeting-Notes/` (all notes → route or delete)
 - [ ] Process `10 - Inbox/Quick-Capture/Quick-Capture-Log` (all items → decide)
 - [ ] Process email (zero or GTD-tagged)
-- [ ] Process Zotero unsorted items
-- [ ] Process GitHub notifications
+- [ ] Process saved links and app notifications
 
 **Inbox count before:** ___ · **After:** ___
 
@@ -37,11 +38,10 @@ created: 2026-03-01
 
 | Metric | This week | Cumulative |
 |--------|-----------|-----------|
-| Papers processed | | |
+| Sources processed | | |
 | Permanent notes created | | |
-| Prompts tested | | |
-| Words written | | |
-| Experiments run | | |
+| Next actions completed | | |
+| Projects moved forward | | |
 
 ### 📝 REFLECTION
 

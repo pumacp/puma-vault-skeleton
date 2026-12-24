@@ -1,24 +1,22 @@
 ---
-title: "{{ title }}"
-author: Shuvangkar Das
-date: ", {{time:HH:mm}}"
+title: "{{title}}"
+type: log
+jd: ""
+para: Resource
 tags: [log, template]
-aliases: []
+created: "{{date}}"
 ---
 
-# 📋 {{ title }}
+# 📋 {{title}}
 
-> [!info] Log Entry
-> Record observations, events, or progress entries below. Each entry should include a date and brief context.
+**What this log tracks:**
 
----
+| Date | Entry | Follow-up |
+|------|-------|-----------|
+| {{date}} | | |
 
-## Log Entries
+## Patterns noticed
+Review the entries now and then, and turn recurring observations into permanent notes.
 
-### {{date}} — Entry
-
-*Add your log entry here.*
-
----
-
-## References
+## See also
+[[Zettelkasten]] · [[GTD]]
